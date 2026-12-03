@@ -34,6 +34,6 @@
   <text class="title" x="170" y="126" text-anchor="middle">MedRAX</text>
   <rect x="118.2" y="137" width="103.6" height="26" rx="13" fill="url(#g)"/>
   <text class="pill" x="170" y="150" text-anchor="middle" dominant-baseline="central">ICML 2025</text>
-  <text class="desc" x="170" y="194" text-anchor="middle">AI agent for chest X-rays</text>
+  <text class="desc" x="170" y="194" text-anchor="middle">AI agent for chest X-ray analysis</text>
 </g>
 </svg>

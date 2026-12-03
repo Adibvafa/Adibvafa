@@ -1,12 +1,18 @@
-"""Build the animated project cards in this folder: python cards/make_cards.py (from the repo root)."""
+"""Build the animated project cards in this folder and point README.md at them: python cards/make_cards.py.
+
+Bump VERSION on every change: GitHub's file CDN keeps serving a cached file at an unchanged path, so each version
+gets new file names.
+"""
 
 import base64
 import io
+import re
 import urllib.request
 from pathlib import Path
 
 from PIL import Image
 
+VERSION = 5
 ROOT = Path(__file__).resolve().parent.parent
 FLUENT = "https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/"
 FONT = "'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
@@ -18,7 +24,7 @@ CARDS = [
      "Next-gen protein function reasoning"),
     ("codontransformer", "CodonTransformer", "codontransformer.png", "Nature Communications",
      "#1 codon optimization tool"),
-    ("medrax", "MedRAX", "medrax_logo.png", "ICML 2025", "AI agent for chest X-rays"),
+    ("medrax", "MedRAX", "medrax_logo.png", "ICML 2025", "AI agent for chest X-ray analysis"),
     ("memorilla", "Memorilla", FLUENT + "Animals/Gorilla.png", "Stanford 2026", "Memory as a modality for LLMs"),
 ]
 
@@ -97,9 +103,15 @@ def card(title: str, src: str, venue: str, desc: str, delay: float) -> str:
 
 
 def main() -> None:
-    """Write every card's SVG next to this script."""
+    """Write every card's SVG under this version's name, drop the old ones and relink README.md."""
+    readme = (ROOT / "README.md").read_text()
+    for old in (ROOT / "cards").glob("*.svg"):
+        old.unlink()
     for i, (slug, title, src, venue, desc) in enumerate(CARDS):
-        (ROOT / "cards" / f"{slug}.svg").write_text(card(title, src, venue, desc, round(0.15 * i, 2)))
+        name = f"{slug}-v{VERSION}.svg"
+        (ROOT / "cards" / name).write_text(card(title, src, venue, desc, round(0.15 * i, 2)))
+        readme = re.sub(rf'cards/{slug}(-v\d+)?\.svg(\?v=\d+)?"', f'cards/{name}"', readme)
+    (ROOT / "README.md").write_text(readme)
 
 
 if __name__ == "__main__":
