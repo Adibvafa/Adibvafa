@@ -11,15 +11,15 @@ ROOT = Path(__file__).resolve().parent.parent
 FLUENT = "https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/"
 FONT = "'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
 CARDS = [
-    ("bioreason", "BioReason", "dna.png", "NeurIPS 2025", "Reasoning over DNA for disease"),
+    ("bioreason", "BioReason", "dna.png", "NeurIPS 2025", "First reasoning model for biology"),
     ("bioreason-pro", "BioReason-Pro", FLUENT + "Objects/Microscope.png", "bioRxiv 2026",
-     "Reasoning about protein function"),
+     "Reasoning for protein function"),
     ("bioreason-pro-2", "BioReason-Pro 2", FLUENT + "Travel%20and%20places/Rocket.png", "NVIDIA 2026",
-     "Next-gen protein reasoning"),
+     "Next-gen protein function reasoning"),
     ("codontransformer", "CodonTransformer", "codontransformer.png", "Nature Communications",
-     "Codon design for 164 organisms"),
+     "#1 open-source codon optimization tool"),
     ("medrax", "MedRAX", "medrax_logo.png", "ICML 2025", "AI agent for chest X-rays"),
-    ("memorilla", "Memorilla", FLUENT + "Animals/Gorilla.png", "Stanford 2026", "Latent memory for LLMs"),
+    ("memorilla", "Memorilla", FLUENT + "Animals/Gorilla.png", "Stanford 2026", "Memory as a modality for LLMs"),
 ]
 
 
@@ -54,7 +54,7 @@ def card(title: str, src: str, venue: str, desc: str, delay: float) -> str:
         The SVG document.
     """
     pill = len(venue) * 8.4 + 28
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="340" height="220" viewBox="0 0 340 220">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="340" height="232" viewBox="0 0 340 232">
 <defs>
   <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#0D9488"/><stop offset="0.55" stop-color="#14B8A6"/><stop offset="1" stop-color="#22D3EE"/>
@@ -62,7 +62,7 @@ def card(title: str, src: str, venue: str, desc: str, delay: float) -> str:
   <filter id="s" x="-10%" y="-10%" width="120%" height="135%">
     <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#0D9488" flood-opacity="0.22"/>
   </filter>
-  <clipPath id="c"><rect x="8" y="8" width="324" height="200" rx="20"/></clipPath>
+  <clipPath id="c"><rect x="8" y="8" width="324" height="212" rx="20"/></clipPath>
 </defs>
 <style>
   .card {{ animation: rise .9s cubic-bezier(.2,.8,.2,1) {delay}s both; }}
@@ -70,27 +70,27 @@ def card(title: str, src: str, venue: str, desc: str, delay: float) -> str:
   .border {{ stroke-dasharray: 1100; stroke-dashoffset: 1100; animation: draw 1.8s ease-out {delay + 0.3}s forwards; }}
   @keyframes draw {{ to {{ stroke-dashoffset: 0; }} }}
   .logo {{ transform-box: fill-box; transform-origin: center; animation: float 3.4s ease-in-out {delay}s infinite; }}
-  @keyframes float {{ 0%, 100% {{ transform: translateY(0); }} 50% {{ transform: translateY(-7px); }} }}
+  @keyframes float {{ 0%, 100% {{ transform: translateY(0); }} 50% {{ transform: translateY(-5px); }} }}
   .shine {{ animation: shine 5s ease-in-out {delay + 1.5}s infinite; }}
   @keyframes shine {{ 0% {{ transform: translateX(-120px); }} 35%, 100% {{ transform: translateX(470px); }} }}
   .title {{ font: 700 26px {FONT}; fill: #0F3D3A; }}
   .pill {{ font: 700 12px {FONT}; fill: #FFFFFF; letter-spacing: .7px; }}
-  .desc {{ font: 600 17px {FONT}; fill: #0F766E; }}
+  .desc {{ font: 600 16px {FONT}; fill: #0F766E; }}
   .arrow {{ font: 700 17px {FONT}; fill: #14B8A6; }}
 </style>
 <g class="card">
-  <rect x="8" y="8" width="324" height="200" rx="20" fill="#FFFFFF" filter="url(#s)"/>
+  <rect x="8" y="8" width="324" height="212" rx="20" fill="#FFFFFF" filter="url(#s)"/>
   <g clip-path="url(#c)">
     <rect x="8" y="8" width="324" height="7" fill="url(#g)"/>
-    <rect class="shine" x="0" y="8" width="60" height="200" fill="#FFFFFF" opacity="0.35" transform="skewX(-20)"/>
+    <rect class="shine" x="0" y="8" width="60" height="212" fill="#FFFFFF" opacity="0.35" transform="skewX(-20)"/>
   </g>
-  <rect class="border" x="8" y="8" width="324" height="200" rx="20" fill="none" stroke="url(#g)" stroke-width="2.5"/>
+  <rect class="border" x="8" y="8" width="324" height="212" rx="20" fill="none" stroke="url(#g)" stroke-width="2.5"/>
   <text class="arrow" x="310" y="38" text-anchor="middle">&#8599;</text>
-  <image class="logo" x="141" y="24" width="58" height="58" href="data:image/png;base64,{icon(src)}"/>
-  <text class="title" x="170" y="114" text-anchor="middle">{title}</text>
-  <rect x="{170 - pill / 2:.1f}" y="126" width="{pill:.1f}" height="24" rx="12" fill="url(#g)"/>
-  <text class="pill" x="170" y="142.3" text-anchor="middle">{venue.upper()}</text>
-  <text class="desc" x="170" y="182" text-anchor="middle">{desc}</text>
+  <image class="logo" x="141" y="36" width="58" height="58" href="data:image/png;base64,{icon(src)}"/>
+  <text class="title" x="170" y="126" text-anchor="middle">{title}</text>
+  <rect x="{170 - pill / 2:.1f}" y="138" width="{pill:.1f}" height="24" rx="12" fill="url(#g)"/>
+  <text class="pill" x="170" y="154.3" text-anchor="middle">{venue.upper()}</text>
+  <text class="desc" x="170" y="194" text-anchor="middle">{desc}</text>
 </g>
 </svg>
 """
