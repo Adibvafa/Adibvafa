@@ -13,11 +13,11 @@ FONT = "'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-se
 CARDS = [
     ("bioreason", "BioReason", "dna.png", "NeurIPS 2025", "First reasoning model for biology"),
     ("bioreason-pro", "BioReason-Pro", FLUENT + "Objects/Microscope.png", "bioRxiv 2026",
-     "Reasoning for protein function"),
+     "Multimodal reasoning for protein function"),
     ("bioreason-pro-2", "BioReason-Pro 2", FLUENT + "Travel%20and%20places/Rocket.png", "NVIDIA 2026",
      "Next-gen protein function reasoning"),
     ("codontransformer", "CodonTransformer", "codontransformer.png", "Nature Communications",
-     "#1 open-source codon optimization tool"),
+     "#1 codon optimization tool"),
     ("medrax", "MedRAX", "medrax_logo.png", "ICML 2025", "AI agent for chest X-rays"),
     ("memorilla", "Memorilla", FLUENT + "Animals/Gorilla.png", "Stanford 2026", "Memory as a modality for LLMs"),
 ]
@@ -75,7 +75,7 @@ def card(title: str, src: str, venue: str, desc: str, delay: float) -> str:
   @keyframes shine {{ 0% {{ transform: translateX(-120px); }} 35%, 100% {{ transform: translateX(470px); }} }}
   .title {{ font: 700 26px {FONT}; fill: #0F3D3A; }}
   .pill {{ font: 700 12px {FONT}; fill: #FFFFFF; letter-spacing: .7px; }}
-  .desc {{ font: 600 16px {FONT}; fill: #0F766E; }}
+  .desc {{ font: 500 16px {FONT}; fill: #0F766E; }}
   .arrow {{ font: 700 17px {FONT}; fill: #14B8A6; }}
 </style>
 <g class="card">
@@ -88,8 +88,8 @@ def card(title: str, src: str, venue: str, desc: str, delay: float) -> str:
   <text class="arrow" x="310" y="38" text-anchor="middle">&#8599;</text>
   <image class="logo" x="141" y="36" width="58" height="58" href="data:image/png;base64,{icon(src)}"/>
   <text class="title" x="170" y="126" text-anchor="middle">{title}</text>
-  <rect x="{170 - pill / 2:.1f}" y="138" width="{pill:.1f}" height="24" rx="12" fill="url(#g)"/>
-  <text class="pill" x="170" y="154.3" text-anchor="middle">{venue.upper()}</text>
+  <rect x="{170 - pill / 2:.1f}" y="137" width="{pill:.1f}" height="26" rx="13" fill="url(#g)"/>
+  <text class="pill" x="170" y="150" text-anchor="middle" dominant-baseline="central">{venue.upper()}</text>
   <text class="desc" x="170" y="194" text-anchor="middle">{desc}</text>
 </g>
 </svg>
