@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D9488,50:14B8A6,100:22D3EE&height=270&section=header&text=Hello%2C%20I%27m%20Adib!%20%F0%9F%8D%81&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=AI%20Researcher%20%C2%B7%20Biologist%20%C2%B7%20Community%20Builder&descSize=20&descAlignY=54&animation=fadeIn" width="100%" alt="Hello, I'm Adib!"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D9488,50:14B8A6,100:22D3EE&height=270&section=header&text=Hello%2C%20I%27m%20Adib!%20%F0%9F%8D%81&fontSize=54&fontColor=ffffff&fontAlignY=33&desc=AI%20Researcher%20%C2%B7%20Biologist%20%C2%B7%20Community%20Builder&descSize=20&descAlignY=50&animation=fadeIn" width="100%" alt="Hello, I'm Adib!"/>
   <br>
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&duration=3000&pause=900&color=0D9488&center=true&vCenter=true&width=720&height=34&lines=Reasoning+models+for+DNA%2C+proteins+and+cells;Memory+for+LLMs+beyond+the+context+window;Foundation+models+for+medicine" alt="Typing SVG"/>
 </p>
