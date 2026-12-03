@@ -13,7 +13,7 @@ FONT = "'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-se
 CARDS = [
     ("bioreason", "BioReason", "dna.png", "NeurIPS 2025", "First reasoning model for biology"),
     ("bioreason-pro", "BioReason-Pro", FLUENT + "Objects/Microscope.png", "bioRxiv 2026",
-     "Multimodal reasoning for protein function"),
+     "Multimodal reasoning for proteins"),
     ("bioreason-pro-2", "BioReason-Pro 2", FLUENT + "Travel%20and%20places/Rocket.png", "NVIDIA 2026",
      "Next-gen protein function reasoning"),
     ("codontransformer", "CodonTransformer", "codontransformer.png", "Nature Communications",

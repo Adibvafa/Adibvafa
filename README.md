@@ -17,14 +17,14 @@
 <h2 align="center">🌟 Featured Research</h2>
 
 <p align="center">
-  <a href="https://bowang-lab.github.io/BioReason/"><img src="cards/bioreason.svg?v=3" width="32%" alt="BioReason"/></a>
-  <a href="https://bioreason.net"><img src="cards/bioreason-pro.svg?v=3" width="32%" alt="BioReason-Pro"/></a>
-  <a href="https://github.com/NVIDIA-BioNeMo/BioReason-Pro-2"><img src="cards/bioreason-pro-2.svg?v=3" width="32%" alt="BioReason-Pro 2"/></a>
+  <a href="https://bowang-lab.github.io/BioReason/"><img src="cards/bioreason.svg?v=4" width="32%" alt="BioReason"/></a>
+  <a href="https://bioreason.net"><img src="cards/bioreason-pro.svg?v=4" width="32%" alt="BioReason-Pro"/></a>
+  <a href="https://github.com/NVIDIA-BioNeMo/BioReason-Pro-2"><img src="cards/bioreason-pro-2.svg?v=4" width="32%" alt="BioReason-Pro 2"/></a>
 </p>
 <p align="center">
-  <a href="https://adibvafa.github.io/CodonTransformer"><img src="cards/codontransformer.svg?v=3" width="32%" alt="CodonTransformer"/></a>
-  <a href="https://bowang-lab.github.io/MedRAX"><img src="cards/medrax.svg?v=3" width="32%" alt="MedRAX"/></a>
-  <a href="https://memory.stanford.edu"><img src="cards/memorilla.svg?v=3" width="32%" alt="Memorilla"/></a>
+  <a href="https://adibvafa.github.io/CodonTransformer"><img src="cards/codontransformer.svg?v=4" width="32%" alt="CodonTransformer"/></a>
+  <a href="https://bowang-lab.github.io/MedRAX"><img src="cards/medrax.svg?v=4" width="32%" alt="MedRAX"/></a>
+  <a href="https://memory.stanford.edu"><img src="cards/memorilla.svg?v=4" width="32%" alt="Memorilla"/></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:14B8A6,100:0D9488&height=120&section=footer" width="100%" alt=""/>
