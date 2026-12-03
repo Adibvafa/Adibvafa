@@ -51,17 +51,28 @@
     </td>
     <td width="33%" valign="top" align="center">
       <br>
-      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Gorilla.png" height="76" alt="Memorilla"/>
-      <h3>Memorilla</h3>
-      <img src="https://img.shields.io/badge/Stanford-2026-8C1515?style=flat-square" alt="Stanford 2026"/>
+      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" height="76" alt="BioReason-Pro 2"/>
+      <h3>BioReason-Pro 2</h3>
+      <img src="https://img.shields.io/badge/NVIDIA_BioNeMo-2026-76B900?style=flat-square" alt="NVIDIA BioNeMo 2026"/>
       <br><br>
-      <a href="https://memory.stanford.edu"><img src="https://img.shields.io/badge/Website-4285F4?style=flat-square&logo=google-chrome&logoColor=white" alt="Website"></a>
-      <a href="https://github.com/snap-stanford/memorilla"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code"></a>
-      <a href="https://arxiv.org/abs/2610.21375"><img src="https://img.shields.io/badge/Paper-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="Paper"></a>
-      <p align="left"><sub>Led a latent memory module for frozen LLMs that compresses a whole document collection into 16 memory tokens, beating Mem0 and MemoRAG on five of eight benchmarks.</sub></p>
+      <a href="https://www.goodfire.com/research/building-stronger-biological-reasoning-models/"><img src="https://img.shields.io/badge/Blog-00B89E?style=flat-square&logo=readme&logoColor=white" alt="Blog"></a>
+      <a href="https://github.com/NVIDIA-BioNeMo/BioReason-Pro-2"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code"></a>
+      <a href="https://huggingface.co/collections/nvidia/bioreason-pro-2"><img src="https://img.shields.io/badge/Models-FFBF00?style=flat-square&logo=huggingface&logoColor=black" alt="Models"></a>
+      <p align="left"><sub>The next BioReason-Pro, with NVIDIA BioNeMo: one 9B model reasons over a protein's ESM3 embedding, GO-GPT predictions and interaction partners to its function and GO terms.</sub></p>
     </td>
   </tr>
   <tr>
+    <td width="33%" valign="top" align="center">
+      <br>
+      <img src="codontransformer.png" height="76" alt="CodonTransformer"/>
+      <h3>CodonTransformer</h3>
+      <img src="https://img.shields.io/badge/Nature_Communications-0B7A75?style=flat-square" alt="Nature Communications"/>
+      <br><br>
+      <a href="https://adibvafa.github.io/CodonTransformer"><img src="https://img.shields.io/badge/Website-4285F4?style=flat-square&logo=google-chrome&logoColor=white" alt="Website"></a>
+      <a href="https://github.com/Adibvafa/CodonTransformer"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code"></a>
+      <a href="https://www.biorxiv.org/content/10.1101/2024.09.13.612903"><img src="https://img.shields.io/badge/Paper-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="Paper"></a>
+      <p align="left"><sub>Engineered a SOTA model that optimizes DNA sequences for protein expression in 164 organisms, releasing the largest toolkit for codon optimization.</sub></p>
+    </td>
     <td width="33%" valign="top" align="center">
       <br>
       <img src="medrax_logo.png" height="76" alt="MedRAX"/>
@@ -75,25 +86,14 @@
     </td>
     <td width="33%" valign="top" align="center">
       <br>
-      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Beating%20Heart.png" height="76" alt="EchoJEPA"/>
-      <h3>EchoJEPA</h3>
-      <img src="https://img.shields.io/badge/arXiv-2026-B31B1B?style=flat-square" alt="arXiv 2026"/>
+      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Gorilla.png" height="76" alt="Memorilla"/>
+      <h3>Memorilla</h3>
+      <img src="https://img.shields.io/badge/Stanford-2026-8C1515?style=flat-square" alt="Stanford 2026"/>
       <br><br>
-      <a href="https://echojepa.com"><img src="https://img.shields.io/badge/Website-4285F4?style=flat-square&logo=google-chrome&logoColor=white" alt="Website"></a>
-      <a href="https://github.com/bowang-lab/EchoJEPA"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code"></a>
-      <a href="https://arxiv.org/abs/2602.02603"><img src="https://img.shields.io/badge/Paper-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="Paper"></a>
-      <p align="left"><sub>Co-developed a latent-predictive foundation model for echocardiography, trained on 18M echocardiograms from 300K patients; robust to acoustic noise and transfers zero-shot to children.</sub></p>
-    </td>
-    <td width="33%" valign="top" align="center">
-      <br>
-      <img src="codontransformer.png" height="76" alt="CodonTransformer"/>
-      <h3>CodonTransformer</h3>
-      <img src="https://img.shields.io/badge/Nature_Communications-0B7A75?style=flat-square" alt="Nature Communications"/>
-      <br><br>
-      <a href="https://adibvafa.github.io/CodonTransformer"><img src="https://img.shields.io/badge/Website-4285F4?style=flat-square&logo=google-chrome&logoColor=white" alt="Website"></a>
-      <a href="https://github.com/Adibvafa/CodonTransformer"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code"></a>
-      <a href="https://www.biorxiv.org/content/10.1101/2024.09.13.612903"><img src="https://img.shields.io/badge/Paper-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="Paper"></a>
-      <p align="left"><sub>Engineered a SOTA model that optimizes DNA sequences for protein expression in 164 organisms, releasing the largest toolkit for codon optimization.</sub></p>
+      <a href="https://memory.stanford.edu"><img src="https://img.shields.io/badge/Website-4285F4?style=flat-square&logo=google-chrome&logoColor=white" alt="Website"></a>
+      <a href="https://github.com/snap-stanford/memorilla"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code"></a>
+      <a href="https://arxiv.org/abs/2610.21375"><img src="https://img.shields.io/badge/Paper-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="Paper"></a>
+      <p align="left"><sub>Led a latent memory module for frozen LLMs that compresses a whole document collection into 16 memory tokens, beating Mem0 and MemoRAG on five of eight benchmarks.</sub></p>
     </td>
   </tr>
 </table>
