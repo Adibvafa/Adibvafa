@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D9488,50:14B8A6,100:22D3EE&height=220&section=header&text=Hello%2C%20I%27m%20Adib!%20%F0%9F%8D%81&fontSize=54&fontColor=ffffff&fontAlignY=34&desc=AI%20Researcher%20%C2%B7%20Biologist%20%C2%B7%20Community%20Builder&descSize=20&descAlignY=54&animation=fadeIn" width="100%" alt="Hello, I'm Adib!"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D9488,50:14B8A6,100:22D3EE&height=220&section=header&text=Hello%2C%20I%27m%20Adib!%20%F0%9F%8D%81&fontSize=54&fontColor=ffffff&fontAlignY=27&desc=AI%20Researcher%20%C2%B7%20Biologist%20%C2%B7%20Community%20Builder&descSize=20&descAlignY=45&animation=fadeIn" width="100%" alt="Hello, I'm Adib!"/>
   <br>
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&duration=3000&pause=900&color=0D9488&center=true&vCenter=true&width=720&height=34&lines=Reasoning+models+for+DNA%2C+proteins+and+cells;Memory+for+LLMs+beyond+the+context+window;Foundation+models+for+medicine" alt="Typing SVG"/>
 </p>
@@ -17,14 +17,14 @@
 <h2 align="center">🌟 Featured Research</h2>
 
 <p align="center">
-  <a href="https://bowang-lab.github.io/BioReason/"><img src="cards/bioreason.svg" width="32%" alt="BioReason"/></a>
-  <a href="https://bioreason.net"><img src="cards/bioreason-pro.svg" width="32%" alt="BioReason-Pro"/></a>
-  <a href="https://github.com/NVIDIA-BioNeMo/BioReason-Pro-2"><img src="cards/bioreason-pro-2.svg" width="32%" alt="BioReason-Pro 2"/></a>
+  <a href="https://bowang-lab.github.io/BioReason/"><img src="cards/bioreason.svg?v=3" width="32%" alt="BioReason"/></a>
+  <a href="https://bioreason.net"><img src="cards/bioreason-pro.svg?v=3" width="32%" alt="BioReason-Pro"/></a>
+  <a href="https://github.com/NVIDIA-BioNeMo/BioReason-Pro-2"><img src="cards/bioreason-pro-2.svg?v=3" width="32%" alt="BioReason-Pro 2"/></a>
 </p>
 <p align="center">
-  <a href="https://adibvafa.github.io/CodonTransformer"><img src="cards/codontransformer.svg" width="32%" alt="CodonTransformer"/></a>
-  <a href="https://bowang-lab.github.io/MedRAX"><img src="cards/medrax.svg" width="32%" alt="MedRAX"/></a>
-  <a href="https://memory.stanford.edu"><img src="cards/memorilla.svg" width="32%" alt="Memorilla"/></a>
+  <a href="https://adibvafa.github.io/CodonTransformer"><img src="cards/codontransformer.svg?v=3" width="32%" alt="CodonTransformer"/></a>
+  <a href="https://bowang-lab.github.io/MedRAX"><img src="cards/medrax.svg?v=3" width="32%" alt="MedRAX"/></a>
+  <a href="https://memory.stanford.edu"><img src="cards/memorilla.svg?v=3" width="32%" alt="Memorilla"/></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:14B8A6,100:0D9488&height=120&section=footer" width="100%" alt=""/>
